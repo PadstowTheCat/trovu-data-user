@@ -16,3 +16,4 @@ qt 1: http://www.google.com/search?hl=<$language>&q=qt%20<query>&ie=utf-8
 app 1: http://www.google.com/search?hl=<$language>&q=app%20<query>&ie=utf-8
 apple 1: http://www.google.com/search?hl=<$language>&q=apple%20<query>&ie=utf-8
 chrome 1: http://www.google.com/search?hl=<$language>&q=chrome%20<query>&ie=utf-8
+p 1: https://dfr.apps.epo.org/digital-file-repository/digital-file-repository-frontend-prod/dossier/<query>
